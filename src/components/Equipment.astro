@@ -22,17 +22,17 @@ const facts = [
 ];
 ---
 
-<section class="section section--dark equipment" id="equipment">
+<section class="section" id="equipment">
   <div class="container equipment__container">
-    <span class="equipment__ghost" aria-hidden="true">85</span>
+    <span class="equipment__ghost" aria-hidden="true">30</span>
 
     <header class="sec-head equipment__head">
-      <span class="sec-index" aria-hidden="true">04</span>
+      <span class="sec-index" aria-hidden="true">02</span>
       <div>
-        <p class="kicker kicker--light">Техника и база</p>
+        <p class="kicker">Техника и база</p>
         <h2>Своя техника, склад и мастерские</h2>
         <p class="lead">
-          85 единиц специализированной техники и производственная база
+          35 единиц специализированной техники и производственная база
           позволяют не зависеть от субподрядчиков и держать сроки.
         </p>
       </div>
@@ -43,7 +43,6 @@ const facts = [
         <ul class="equipment__facts">
           {facts.map((fact) => <li>{fact}</li>)}
         </ul>
-        <a class="btn btn--light" href="#contacts">Обсудить проект</a>
       </div>
 
       <ul class="equipment__gallery">
@@ -95,7 +94,7 @@ const facts = [
     font-weight: 700;
     line-height: 0.8;
     letter-spacing: -0.06em;
-    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.07);
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.05);
     pointer-events: none;
     user-select: none;
   }
@@ -128,8 +127,8 @@ const facts = [
   .equipment__facts li {
     position: relative;
     padding: 0.55rem 0 0.55rem 1.4rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    color: var(--on-dark-muted);
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
     font-size: 0.92rem;
   }
 
@@ -140,7 +139,7 @@ const facts = [
     top: 1.05em;
     width: 0.55rem;
     height: 0.55rem;
-    border: 1px solid var(--accent-bright);
+    border: 1px solid var(--accent);
     transform: rotate(45deg);
   }
 
@@ -152,8 +151,8 @@ const facts = [
 
   .equipment__media {
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    background: var(--navy-2);
+    border: 1px solid var(--line);
+    background: #f5f5f5;
   }
 
   .equipment__media :global(img) {
@@ -177,7 +176,7 @@ const facts = [
   }
 
   .equipment__caption > span {
-    color: var(--accent-bright);
+    color: var(--accent);
     font-family: var(--font-mono);
     font-size: 0.6rem;
     letter-spacing: 0.1em;
@@ -186,13 +185,13 @@ const facts = [
 
   .equipment__caption strong {
     display: block;
-    color: var(--on-dark);
+    color: var(--text);
     font-size: 0.86rem;
     font-weight: 600;
   }
 
   .equipment__caption em {
-    color: var(--on-dark-muted);
+    color: var(--muted);
     font-style: normal;
   }
 

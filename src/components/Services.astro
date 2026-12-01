@@ -5,7 +5,7 @@ import { services } from '../data/site';
 <section class="section" id="services">
   <div class="container">
     <header class="sec-head">
-      <span class="sec-index" aria-hidden="true">02</span>
+      <span class="sec-index" aria-hidden="true">03</span>
       <div>
         <p class="kicker">Услуги</p>
         <h2>Полный цикл работ по линии</h2>
@@ -21,12 +21,7 @@ import { services } from '../data/site';
         <li class="service">
           <span class="service__num">{String(index + 1).padStart(2, '0')}</span>
           <h3>{service.title}</h3>
-          <p>{service.text}</p>
-          <span class="service__mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path d="M7 17 17 7M9 7h8v8" />
-            </svg>
-          </span>
+          <p class="service__text">{service.text}</p>
         </li>
       ))}
     </ul>
@@ -37,7 +32,9 @@ import { services } from '../data/site';
   .services {
     border-top: 1px solid var(--line-strong);
   }
-
+  .service__text {
+    align-self: self-start;
+  }
   .service {
     display: grid;
     grid-template-columns: 4.5rem 1fr 1.05fr 2rem;

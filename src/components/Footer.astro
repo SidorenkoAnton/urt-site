@@ -1,6 +1,7 @@
 ---
 import LogoMark from './LogoMark.astro';
 import { site, navigation } from '../data/site';
+import Logo from '../layouts/Logo.astro';
 
 const year = new Date().getFullYear();
 ---
@@ -10,8 +11,7 @@ const year = new Date().getFullYear();
     <div class="footer__top">
       <div class="footer__brand">
         <span class="footer__logo">
-          <LogoMark />
-          <span>{site.name}</span>
+          <Logo />
         </span>
         <p>Строительство волоконно-оптических линий связи под ключ</p>
       </div>
@@ -27,6 +27,7 @@ const year = new Date().getFullYear();
       <div class="footer__contacts">
         <a href={site.phoneHref}>{site.phoneLabel}</a>
         <a href={site.emailHref}>{site.email}</a>
+        <span>346711, Ростовская область, Аксайский район, п. Реконструктор, ул. Отраслевая,3</span>
         <span>{site.hours}</span>
       </div>
     </div>
@@ -67,7 +68,7 @@ const year = new Date().getFullYear();
   }
 
   .footer__logo :global(svg) {
-    height: 2rem;
+    height: 3rem;
     width: auto;
   }
 

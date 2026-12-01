@@ -1,0 +1,112 @@
+---
+import { licenses } from "../data/site";
+---
+
+<section class="section" id="licenses">
+  <div class="container">
+    <header class="sec-head">
+      <span class="sec-index" aria-hidden="true">04</span>
+      <div>
+        <p class="kicker">Документы</p>
+        <h2>Лицензии и допуски СРО</h2>
+        <p class="lead">
+          ООО «Южрегионтелеком» является членом саморегулируемых организаций 
+          и имеет допуски ко всем видам выполняемых работ.
+        </p>
+      </div>
+    </header>
+
+    <ul class="licenses">
+      {licenses.map((license, index) => (
+        <li class="license">
+          <span class="license__num">{String(index + 1).padStart(2, '0')}</span>
+          <div class="license__content">
+            <h3>{license.title}</h3>
+            <p class="license__number">{license.number}</p>
+          </div>
+          <a href={license.pdf} class="license__download" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" />
+            </svg>
+            PDF
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+    .licenses {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .license {
+      display: grid;
+      grid-template-columns: 3rem 1fr auto;
+      gap: 1.5rem;
+      align-items: center;
+      padding: clamp(1.35rem, 2.4vw, 1.9rem) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .license__num {
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+    }
+
+    .license__content h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .license__sro {
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-bottom: 0.25rem;
+    }
+
+    .license__number {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .license__download {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.85rem;
+      transition: all 0.2s var(--ease);
+    }
+
+    .license__download:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: white;
+    }
+
+    .license__download svg {
+      width: 1rem;
+      height: 1rem;
+    }
+
+    @media (max-width: 700px) {
+      .license {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+      }
+
+      .license__download {
+        justify-self: start;
+      }
+    }
+</style>
