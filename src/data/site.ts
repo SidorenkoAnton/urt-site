@@ -1,9 +1,9 @@
 export const site = {
   name: 'ЮЖРЕГИОНТЕЛЕКОМ',
-  phoneLabel: '+7 (XXX) XXX-XX-XX',
-  phoneHref: 'tel:+70000000000',
-  email: 'info@yrt-telecom.ru',
-  emailHref: 'mailto:info@yrt-telecom.ru',
+  phoneLabel: '+7 (863) 278-90-95',
+  phoneHref: 'tel:+78637289095',
+  email: 'urt@urtelecom.ru',
+  emailHref: 'mailto:info@urt@urtelecom.ru',
   hours: 'ПН–ПТ: 9:00–18:00 (МСК)',
 };
 

@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import cable from '../assets/cable.jpg';
 import { metrics } from '../data/site';
+import { EXPIRIENCE_YEARS } from '../shared/utils'
 
 const contourPath = (cx: number, cy: number, baseR: number, seed: number) => {
   const steps = 72;
@@ -69,12 +70,13 @@ const crosses = [
 
   <div class="container hero__inner">
     <div class="hero__copy">
-      <p class="kicker kicker--light">Строительство ВОЛС · Россия</p>
+      <p class="kicker kicker--light">ВОЛС · ЭНЕРГЕТИКА · ВОДОСНАБЖЕНИЕ</p>
 
-      <h1>Оптика, которая<br />соединяет <span>города</span></h1>
+      <!-- <h1>Оптика, которая<br />соединяет <span>города</span></h1> -->
+      <h1>Строим инженерные<br />сети <span>с 1999 года</span></h1>
 
       <p class="hero__lead">
-        Проектируем и строим магистральные и внутризоновые линии связи под ключ.
+        Проектируем, строим и обслуживаем объекты связи, энергетики и водоснабжения.
         Собственная техника, инженеры и допуск СРО.
       </p>
 
@@ -116,25 +118,15 @@ const crosses = [
       </div>
 
       <dl class="passport__rows">
-        <div><dt>Построено</dt><dd>4 500 км</dd></div>
-        <div><dt>Техника</dt><dd>85 ед.</dd></div>
-        <div><dt>Опыт</dt><dd>12 лет</dd></div>
+        <div><dt>Построено</dt><dd>3 000+ км</dd></div>
+        <div><dt>Техника</dt><dd>30+ ед.</dd></div>
+        <div><dt>Опыт</dt><dd>{EXPIRIENCE_YEARS} лет</dd></div>
       </dl>
 
       <p class="passport__foot">Допуск СРО · Проектирование и строительство</p>
     </aside>
   </div>
 
-  <div class="hero__metrics">
-    <div class="container hero__metrics-grid">
-      {metrics.map((metric) => (
-        <div class="hero__metric">
-          <span class="hero__metric-value">{metric.value}<i>{metric.unit}</i></span>
-          <span class="hero__metric-label">{metric.label}</span>
-        </div>
-      ))}
-    </div>
-  </div>
 </section>
 
 <style>
