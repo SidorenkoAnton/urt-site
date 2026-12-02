@@ -9,9 +9,9 @@ export const site = {
 
 export const navigation = [
   { href: '#about', label: 'О компании' },
-  { href: '#services', label: 'Услуги' },
-  { href: '#projects', label: 'Проекты' },
   { href: '#equipment', label: 'Техника' },
+  { href: '#services', label: 'Услуги' },
+  { href: '#licenses', label: 'Документы'},
   { href: '#contacts', label: 'Контакты' },
 ];
 
